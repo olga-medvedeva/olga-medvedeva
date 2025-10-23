@@ -2,10 +2,10 @@
 
 I'm junior data analysist with expirience in multiple programming languages
 
-### Connect with me
+### Connect with me:
 [<img src="https://upload.wikimedia.org/wikipedia/commons/7/79/HeadHunter_logo.png" alt="hh" width="30"/>](https://hh.ru/resume/67d25d29ff0b8c9c230039ed1f3837506a5378) [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/1024px-Telegram_logo.svg.png" alt="telegram" width="30"/>](https://t.me/olga_medvedeva_r)
 
-### Languages and tools
+### Languages and tools:
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/1163px-Postgresql_elephant.svg.png" alt="postgres" width="30"/> <img src="https://336118.selcdn.ru/Gutsy-Culebra/products/Yandex-DataLens-Logo.png" alt="datalens" width="35"/> <img src="https://avatars.githubusercontent.com/u/50630501?s=200&v=4" alt="python" width="30"/> <img src="https://cdn.worldvectorlogo.com/logos/pandas.svg" alt="pandas" width="30"/> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Created_with_Matplotlib-logo.svg/2048px-Created_with_Matplotlib-logo.svg.png" alt="matplotlib" width="30"/> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DBeaver_logo.svg/2048px-DBeaver_logo.svg.png" alt="matplotlib" width="30"/>
 <!--
 Here are some ideas to get you started:
