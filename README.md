@@ -1,8 +1,10 @@
-## Hi there 👋
+## Hi there, i'm Olga 👋
 
+## I'm junior data analysist with expirience in multiple programming languages
+
+## Connect with me
+<img src="[HeadHunter_logo.png](https://upload.wikimedia.org/wikipedia/commons/7/79/HeadHunter_logo.png)" alt="drawing" style="width:200px;"/>
 <!--
-**olga-medvedeva/olga-medvedeva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
